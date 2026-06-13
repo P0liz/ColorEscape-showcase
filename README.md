@@ -14,6 +14,12 @@
 This repository represents a private **Technical Showcase** containing the main architecture, core gameplay modules, and programming patterns adopted to ensure a smooth experience.
 
 
+## 🔗 Links & Demo
+* **Play the Demo**: [Itch.io](https://p0liz.itch.io/color-escape)
+<!-- *  **Google Play Store**: [Link to Store page](https://play.google.com) -->
+<!-- *  **Steam**: [Link to Store page](https://store.steampowered.com) -->
+
+
 ## 🕹️ Overview and Gameplay Loop
 
 The player must navigate a dynamic maze filled with treacherous enemies, trying to find the escape route. 
@@ -162,8 +168,9 @@ This project significantly expanded my technical skillset across multiple domain
 
 ## 🚧 Current Status & Future Roadmap
 
-**Current Status:** Beta  
-The game is currently in beta testing phase, with core mechanics fully implemented and optimized. A public demo release is planned for the near future (late spring 2026).
+**Current Status:** in developement  
+A public demo is available: play it in the browser or download it for Android on [Itch.io](https://p0liz.itch.io/color-escape).
+I'm planning to publish a more complete version also on Steam and the Google Play Store.
 
 **Planned Features & Improvements:**
 
@@ -176,16 +183,6 @@ The game is currently in beta testing phase, with core mechanics fully implement
 - **Collectibles & Challenges**  
   Hidden collectibles scattered throughout levels and optional challenges to encourage exploration and mastery.
 
-- **WebGL Build**  
-  Adaptation for browser-based play to increase accessibility and reach.
-
-
-<!--
-## 🔗 Links & Demo
-*(If available, you can insert links to your release platforms here)*
-*   🎮 **Play the Demo on Itch.io**: [Link to your demo](https://itch.io)
-*   🤖 **Google Play Store**: [Link to Store page](https://play.google.com)
--->
 
 ## ✉️ Professional Contacts & Info
 
